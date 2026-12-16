@@ -4,13 +4,15 @@
  * \author Jianlong Chen <jianlong99@gmail.com>
  * \date 2013-11-20
  */
-/* $Id$ */
 #include "tellwait.h"
+#include "error.h"
 #include <sys/types.h>
 #include <sys/mman.h>
 #include <fcntl.h>
 #include <unistd.h>
 #include <errno.h>
+#include <stdio.h>
+#include <stdlib.h>
 
 int main ()
 {

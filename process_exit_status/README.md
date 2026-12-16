@@ -3,7 +3,7 @@ process_exit_status
 
 Environment
 -
-Already test in Ubuntu 14.04
+Already test in Ubuntu 26.04
 
 See
 -

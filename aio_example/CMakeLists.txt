@@ -1,6 +1,6 @@
-PROJECT (ace_internal_ch01)
-CMAKE_MINIMUM_REQUIRED (VERSION 2.8)
+cmake_minimum_required (VERSION 3.20)
+project (aio_example)
 
-SET (SOURCE_FILES aio_example.cpp)
-ADD_EXECUTABLE (aio_example ${SOURCE_FILES})
-TARGET_LINK_LIBRARIES (aio_example rt)
+set (SOURCE_FILES aio_example.cpp)
+add_executable (aio_example ${SOURCE_FILES})
+target_link_libraries (aio_example rt)

@@ -1,4 +1,5 @@
 #include "tellwait.h"
+#include "error.h"
 #include <signal.h>
 
 static volatile sig_atomic_t sigflag; /* set nonzero by sig handler */

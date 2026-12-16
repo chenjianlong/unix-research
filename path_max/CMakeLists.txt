@@ -1,8 +1,8 @@
-PROJECT (path_max)
-CMAKE_MINIMUM_REQUIRED (VERSION 2.6)
+cmake_minimum_required (VERSION 3.20)
+project (path_max)
 
-INCLUDE_DIRECTORIES (${CMAKE_SOURCE_DIR})
+include_directories (${CMAKE_SOURCE_DIR})
 
-SET (locale_SOURCE_FILES main.cpp)
+set (locale_SOURCE_FILES main.cpp)
 
-ADD_EXECUTABLE (path_max ${locale_SOURCE_FILES})
+add_executable (path_max ${locale_SOURCE_FILES})
