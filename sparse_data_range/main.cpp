@@ -62,7 +62,7 @@ int main(int argc, char *argv[])
             break;
         }
 
-        cout << "found data range, off=" << off << ", len=" << (hole_off - off) << endl;
+        cout << "Found data range, off=" << off << ", len=" << (hole_off - off) << endl;
         off = hole_off;
         if (off >= st.st_size) {
             break;
